@@ -1,0 +1,27 @@
+{
+  "checks": 180,
+  "widths": [
+    320,
+    360,
+    375,
+    390,
+    430,
+    768,
+    1024,
+    1280,
+    1440,
+    1920
+  ],
+  "routes": [
+    "/",
+    "/atuacao",
+    "/orientacoes",
+    "/sobre",
+    "/contato",
+    "/politica-de-privacidade",
+    "/politica-de-cookies",
+    "/termos-de-uso",
+    "/notfound"
+  ],
+  "issues": []
+}
